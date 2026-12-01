@@ -1,0 +1,28 @@
+=== OS & KERNEL ===
+Linux debian 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+VERSION="13 (trixie)"
+=== CPU ===
+CPU(s):                                    8
+Lista de CPU(s) on-line:                   0-7
+Thread(s) per núcleo:                      2
+CPU(s) MHz de escala:                      43%
+CPU MHz máx.:                              4384,0000
+CPU MHz mín.:                              400,0000
+CPU(s) de nó0 NUMA:                        0-7
+=== MEMORY ===
+               total       usada       livre    compart.  buff/cache  disponível
+Mem.:           14Gi       7,0Gi       317Mi        92Mi       7,1Gi       7,9Gi
+Swap:           15Gi       512Ki        15Gi
+=== DOCKER ===
+Docker version 29.10.1, build c48360f
+ Server Version: 29.10.1
+ Storage Driver: overlayfs
+ Cgroup Driver: systemd
+ Operating System: Debian GNU/Linux 13 (trixie)
+ CPUs: 8
+ Total Memory: 14.91GiB
+=== IMAGES ===
+IMAGE                      ID             DISK USAGE   CONTENT SIZE   EXTRA
+cnuvem23/sysbench:alpine   c147bad76f56       17.5MB         5.88MB        
+cnuvem23/sysbench:debian   c92521331f9d        357MB          101MB        
