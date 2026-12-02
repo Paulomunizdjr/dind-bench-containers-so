@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="155" viewBox="0 0 1200 155" role="img" aria-label="DinD-Bench — Containers">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="50%" stop-color="#0B4F7A"/>
+      <stop offset="100%" stop-color="#0D80BF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A8E8"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#00A8E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="155" rx="16" ry="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)" opacity="0.9"/>
+  <circle cx="1080" cy="35" r="120" fill="#00A8E8" opacity="0.09"/>
+  <circle cx="1140" cy="140" r="85" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="90" cy="145" r="95" fill="#0D80BF" opacity="0.10"/>
+  <text x="600" y="74" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="0.8">DinD-Bench — Containers</text>
+  <text x="600" y="114" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0.4">Avaliação de Performance em Docker e Docker-in-Docker</text>
+</svg>

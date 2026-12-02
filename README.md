@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,50:0B4F7A,100:0D80BF&height=140&section=header&text=DinD-Bench%20%E2%80%94%20Containers&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Avalia%C3%A7%C3%A3o%20de%20Performance%20em%20Docker%20e%20Docker-in-Docker&descAlignY=70&descSize=15" alt="DinD-Bench Header"/>
+<img width="100%" src="./assets/header.svg" alt="DinD-Bench Header"/>
 
 <div align="center">
 
